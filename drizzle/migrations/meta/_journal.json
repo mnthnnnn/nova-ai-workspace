@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796623917848,
+      "tag": "0000_create_nova_ai_profiles_and_chat",
+      "breakpoints": true
+    }
+  ]
+}
